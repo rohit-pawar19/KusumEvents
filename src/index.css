@@ -1,0 +1,252 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Jost:wght@300;400;500;600;700&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  --color-kusum-maroon: #641C23;
+  --color-kusum-gold: #AD9256;
+  --color-kusum-ivory: #FAF5E9;
+  --color-kusum-dark: #361216;
+  --color-kusum-beige: #E8DCC5;
+
+  --font-heading: "Cormorant Garamond", serif;
+  --font-body: "Jost", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background-color: #FAF5E9;
+  font-family: "Jost", sans-serif;
+  color: #392E29;
+}
+
+button {
+  cursor: pointer;
+}
+
+@keyframes menuReveal {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.mobile-menu {
+  animation: menuReveal 0.3s ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .mobile-menu {
+    animation: none;
+  }
+}.nav-link {
+  position: relative;
+  color: #641C23;
+  font-size: 14px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #AD9256;
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  bottom: -8px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0;
+  height: 1px;
+  background-color: #AD9256;
+  transition: width 0.3s ease;
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+.nav-link.active {
+  color: #AD9256;
+}
+
+.nav-link.active::after {
+  width: 100%;
+}
+.event-btn {
+    background-color: #641C23;
+    color: #FAF5E9;
+    padding: 12px 24px;
+    border: 1px solid #AD9256;
+    font-size: 14px;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+}
+
+.event-btn:hover {
+    background-color: #AD9256;
+    color: #361216;
+}
+.golden-line {
+    width: 160px;
+    height: 1px;
+    background-color: #AD9256;
+}
+
+.golden-diamond {
+    width: 8px;
+    height: 8px;
+    background-color: #AD9256;
+    transform: rotate(45deg);
+}
+.kusum-header {
+    background-color: #FAF5E9;
+    border-top: 3px solid #AD9256;
+    border-bottom: 2px solid #AD9256;
+}
+.kusum-header {
+    background-color: #FAF5E9;
+    border-top: 3px solid #AD9256;
+    border-bottom: 2px solid #AD9256;
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+}
+.menu-btn {
+    position: absolute;
+    right: 20px;
+    color: #641C23;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.menu-btn:hover {
+    color: #AD9256;
+}
+/* =========================
+   Home Hero Section
+========================= */
+
+.hero-section {
+    position: relative;
+    width: 100%;
+    height: 80vh;
+    overflow: hidden;
+}
+
+.hero-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(30, 10, 12, 0.55);
+}
+.hero-content {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    color: #FAF5E9;
+}
+
+.hero-subtitle {
+    color: #D6BC80;
+    font-size: 14px;
+    letter-spacing: 5px;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.hero-title {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 80px;
+    font-weight: 500;
+    line-height: 1.1;
+    margin-bottom: 25px;
+}
+
+.hero-description {
+    font-size: 17px;
+    max-width: 650px;
+    line-height: 1.8;
+    color: #FAF5E9;
+}
+.hero-golden-line {
+    width: 70px;
+    height: 1px;
+    background-color: #AD9256;
+}
+
+.hero-diamond {
+    width: 8px;
+    height: 8px;
+    background-color: #AD9256;
+    transform: rotate(45deg);
+}
+.hero-primary-btn {
+    background-color: #AD9256;
+    color: #361216;
+    padding: 15px 30px;
+    border: 1px solid #AD9256;
+    font-size: 14px;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+}
+
+.hero-primary-btn:hover {
+    background-color: #641C23;
+    color: #FAF5E9;
+}
+
+.hero-secondary-btn {
+    background-color: transparent;
+    color: #FAF5E9;
+    padding: 15px 30px;
+    border: 1px solid #AD9256;
+    font-size: 14px;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+}
+
+.hero-secondary-btn:hover {
+    background-color: #AD9256;
+    color: #361216;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
